@@ -55,6 +55,8 @@
         "0.15-beta",
         "0.16-beta",
         "0.2-beta",
-        "0.22-beta"
-    ]
+        "0.22-beta",
+        "0.3-beta"
+    ],
+    "Modlist": "https://raw.githubusercontent.com/BolitaSosig/ClownlandsIII-Config/refs/heads/main/modlists/modlist_hyturcraft.html"
 }
