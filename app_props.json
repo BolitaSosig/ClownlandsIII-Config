@@ -2,7 +2,7 @@
     "Index": 1,
     "Id": "a373b5e1-665e-42d1-9252-5744982f6d3e",
     "Ip": "malls-rainbow.tun.ply.gg",
-    "Name": "Minecraft - HyturCraft RPGa",
+    "Name": "Minecraft - HyturCraft RPG",
     "MCVersion": "1.20.1",
     "Loader": "Fabric (0.16.10)",
     "CSName": [
@@ -13,13 +13,13 @@
     "Launcher": [
         {
             "Profile": "dev",
-            "Version": "0.5-beta",
-            "Url": "https://github.com/BolitaSosig/ClownlandsIII-Config/releases/download/0.5-beta/ClownlandsLauncher-dev.zip"
+            "Version": "0.6-beta",
+            "Url": "https://github.com/BolitaSosig/ClownlandsIII-Config/releases/download/0.6-beta/ClownlandsLauncher-dev.zip"
         },
         {
             "Profile": "rel",
-            "Version": "0.5-beta",
-            "Url": "https://github.com/BolitaSosig/ClownlandsIII-Config/releases/download/0.5-beta/ClownlandsLauncher.zip"
+            "Version": "0.6-beta",
+            "Url": "https://github.com/BolitaSosig/ClownlandsIII-Config/releases/download/0.6-beta/ClownlandsLauncher.zip"
         }
     ],
     "Resources": [
@@ -57,9 +57,10 @@
         "0.2-beta",
         "0.22-beta",
         "0.3-beta",
-        "0.5-beta"
+        "0.5-beta",
+        "0.6-beta"
     ],
     "Modlist": "https://raw.githubusercontent.com/BolitaSosig/ClownlandsIII-Config/refs/heads/main/modlists/modlist_hyturcraft.html",
     "Modpack": "https://edge.forgecdn.net/files/10038/483/HyturCraft-RPG-0.5.0.zip",
-    "Modpack-SHA-256": "6e13c0f7164b02170fd51df84c3203457c0006604b804008b56aff349c1aaf5e"
+    "Modpack-SHA-256": "6e13c0f7164b02170fd51df84c3203457c0006604b804008b56aff349c1aaf5d"
 }
