@@ -60,5 +60,6 @@
         "0.5-beta"
     ],
     "Modlist": "https://raw.githubusercontent.com/BolitaSosig/ClownlandsIII-Config/refs/heads/main/modlists/modlist_hyturcraft.html",
-    "Modpack": "https://edge.forgecdn.net/files/10038/483/HyturCraft-RPG-0.5.0.zip"
+    "Modpack": "https://edge.forgecdn.net/files/10038/483/HyturCraft-RPG-0.5.0.zip",
+    "Modpack-SHA-256": "b1d72db367a02f3957affe927bd907045602f5ec61759e846b9a47379663019a"
 }
