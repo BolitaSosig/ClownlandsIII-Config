@@ -2,7 +2,7 @@
     "Index": 1,
     "Id": "a373b5e1-665e-42d1-9252-5744982f6d3e",
     "Ip": "malls-rainbow.tun.ply.gg",
-    "Name": "Minecraft - HyturCraft RPG",
+    "Name": "Minecraft - HyturCraft RPGa",
     "MCVersion": "1.20.1",
     "Loader": "Fabric (0.16.10)",
     "CSName": [
@@ -61,5 +61,5 @@
     ],
     "Modlist": "https://raw.githubusercontent.com/BolitaSosig/ClownlandsIII-Config/refs/heads/main/modlists/modlist_hyturcraft.html",
     "Modpack": "https://edge.forgecdn.net/files/10038/483/HyturCraft-RPG-0.5.0.zip",
-    "Modpack-SHA-256": "b1d72db367a02f3957affe927bd907045602f5ec61759e846b9a47379663019a"
+    "Modpack-SHA-256": "6e13c0f7164b02170fd51df84c3203457c0006604b804008b56aff349c1aaf5d"
 }
