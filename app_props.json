@@ -13,13 +13,13 @@
     "Launcher": [
         {
             "Profile": "dev",
-            "Version": "0.95-beta",
-            "Url": "https://github.com/BolitaSosig/ClownlandsIII-Config/releases/download/0.95-beta/ClownlandsLauncher-dev.zip"
+            "Version": "0.96-beta",
+            "Url": "https://github.com/BolitaSosig/ClownlandsIII-Config/releases/download/0.96-beta/ClownlandsLauncher-dev.zip"
         },
         {
             "Profile": "rel",
-            "Version": "0.95-beta",
-            "Url": "https://github.com/BolitaSosig/ClownlandsIII-Config/releases/download/0.95-beta/ClownlandsLauncher.zip"
+            "Version": "0.96-beta",
+            "Url": "https://github.com/BolitaSosig/ClownlandsIII-Config/releases/download/0.96-beta/ClownlandsLauncher.zip"
         }
     ],
     "Resources": [
@@ -64,6 +64,7 @@
         "0.85-beta",
         "0.9-beta",
         "0.95-beta",
+        "0.96-beta",
         "1.0"
     ],
     "Modlist": "https://raw.githubusercontent.com/BolitaSosig/ClownlandsIII-Config/refs/heads/main/modlists/modlist_hyturcraft.html",
