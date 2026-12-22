@@ -13,13 +13,13 @@
     "Launcher": [
         {
             "Profile": "dev",
-            "Version": "0.97-beta",
-            "Url": "https://github.com/BolitaSosig/ClownlandsIII-Config/releases/download/0.97-beta/ClownlandsLauncher-dev.zip"
+            "Version": "1.0",
+            "Url": "https://github.com/BolitaSosig/ClownlandsIII-Config/releases/download/1.0/ClownlandsLauncher-dev.zip"
         },
         {
             "Profile": "rel",
-            "Version": "0.97-beta",
-            "Url": "https://github.com/BolitaSosig/ClownlandsIII-Config/releases/download/0.97-beta/ClownlandsLauncher.zip"
+            "Version": "1.0",
+            "Url": "https://github.com/BolitaSosig/ClownlandsIII-Config/releases/download/1.0/ClownlandsLauncher.zip"
         }
     ],
     "Resources": [
